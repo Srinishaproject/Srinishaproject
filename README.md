@@ -1,28 +1,41 @@
-# 👋 Hi, I'm Srinisha
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-hero-light.svg" /><img src="./assets/sq-hero.svg" width="100%" alt="SRINISH A, drawn in red squares" /></picture>
+</p>
 
-Welcome to my GitHub profile!
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-about-light.svg" /><img src="./assets/sq-about.svg" width="100%" alt="About SRINISH A, as a git log" /></picture>
+</p>
 
-## 🚀 About Me
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-stack-light.svg" /><img src="./assets/sq-stack.svg" width="100%" alt="Languages and tools" /></picture>
+</p>
 
-I'm a passionate software developer who enjoys learning new technologies and building practical applications. I like solving real-world problems through programming and continuously improving my technical skills.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-stats-light.svg" /><img src="./assets/sq-stats.svg" width="100%" alt="Stats and languages" /></picture>
+</p>
 
-* 💻 Interested in Software Development
-* 🌱 Currently learning new technologies and frameworks
-* 🤝 Open to collaborating on open-source and innovative projects
-* 📚 Always eager to learn and grow as a developer
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-streak-light.svg" /><img src="./assets/sq-streak.svg" width="100%" alt="Contribution streak heatmap" /></picture>
+</p>
 
-## 🛠️ Skills
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-title-light.svg" /><img src="./assets/sq-title.svg" width="100%" alt="Projects" /></picture>
+</p>
 
-* **Programming Languages:** Java, Python
-* **Web Technologies:** HTML, CSS, JavaScript
-* **Frameworks:** React
-* **Database:** MySQL, MongoDB
-* **Tools:** Git, GitHub, VS Code
+<p align="center">
+<a href="https://github.com/Srinishaproject/Fullstack"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-0-light.svg" /><img src="./assets/sq-repo-0.svg" width="49%" alt="Fullstack" /></picture></a>
+<a href="https://github.com/Srinishaproject/CampusCare"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-1-light.svg" /><img src="./assets/sq-repo-1.svg" width="49%" alt="CampusCare" /></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/Srinishaproject/devops1"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-2-light.svg" /><img src="./assets/sq-repo-2.svg" width="49%" alt="devops1" /></picture></a>
+<a href="https://github.com/Srinishaproject/myproject"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-repo-3-light.svg" /><img src="./assets/sq-repo-3.svg" width="49%" alt="myproject" /></picture></a>
+</p>
 
-## 📫 Connect With Me
+<p align="center">
+  <a href="https://github.com/Srinishaproject"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-link-github-light.svg" /><img src="./assets/sq-link-github.svg" width="24%" alt="GitHub" /></picture></a>
+  <a href="https://github.com/Srinishaproject"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-link-website-light.svg" /><img src="./assets/sq-link-website.svg" width="24%" alt="Website" /></picture></a>
+</p>
 
-* GitHub: https://github.com/Srinishaproject
-  
-
-⭐ Thanks for visiting my profile! 
-
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-push-light.svg" /><img src="./assets/sq-push.svg" width="100%" alt="git push origin main" /></picture>
+</p>
