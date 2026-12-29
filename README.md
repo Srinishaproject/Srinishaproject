@@ -1,9 +1,9 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-hero-light.svg" /><img src="./assets/sq-hero.svg" width="100%" alt="SRINISH A, drawn in red squares" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-hero-light.svg" /><img src="./assets/sq-hero.svg" width="100%" alt="SRINISHA, drawn in red squares" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-about-light.svg" /><img src="./assets/sq-about.svg" width="100%" alt="About SRINISH A, as a git log" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-about-light.svg" /><img src="./assets/sq-about.svg" width="100%" alt="About SRINISHA, as a git log" /></picture>
 </p>
 
 <p align="center">
