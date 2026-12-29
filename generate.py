@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image
 
 USERNAME = "Srinishaproject"
-DISPLAY_NAME = "SRINISHA"
+DISPLAY_NAME = "SRINISH A"
 FALLBACK_BIO = "Software developer learning to build practical applications with Java, Python, and modern web technologies."
 FALLBACK_LOCATION = "India"
 ROLE_LABEL = "Software developer"
@@ -33,29 +33,29 @@ STACK_ITEMS = [
     ("GitHub", "#F2ECEC", "GH"),
 ]
 
-BG = "#0B0505"
-BORDER = "#221212"
-TILE_BG = "#160A0A"
-TILE_BORDER = "#271313"
-TEXT = "#F2ECEC"
-MUTED = "#9A8E8E"
-RED = "#FF2A2A"
-CORAL = "#FF6B6B"
+BG = "#140711"
+BORDER = "#341326"
+TILE_BG = "#22101B"
+TILE_BORDER = "#402136"
+TEXT = "#FFF1F7"
+MUTED = "#CDA8BA"
+RED = "#FF5DA2"
+CORAL = "#FF91C2"
 FONT_STACK = "'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace"
 
 AVATAR_PALETTE = [
-    "#140404",
-    "#2E0606",
-    "#540808",
-    "#850B0B",
-    "#B81212",
-    "#E61E1E",
-    "#FF4242",
-    "#FF7878",
+    "#1C0915",
+    "#380F29",
+    "#65133F",
+    "#961553",
+    "#C22A70",
+    "#E84A91",
+    "#FF78B3",
+    "#FFC0D8",
 ]
 
-HEATMAP_PALETTE = ["#180A0A", "#570A0A", "#9E1111", "#E61E1E", "#FF6B6B"]
-WAFFLE_PALETTE = ["#EB1E1E", "#EAE2E2", "#F2796B", "#8F1111", "#5E4646"]
+HEATMAP_PALETTE = ["#24101A", "#72163E", "#AD205A", "#DF4A87", "#FF91C2"]
+WAFFLE_PALETTE = ["#E84A91", "#FFF1F7", "#FF91C2", "#A11E58", "#77445D"]
 
 FONT_5X7 = {
     "A": ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],
@@ -366,40 +366,37 @@ def build_hero(data):
             y = y0 + r * (sq + gap)
             rects.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{sq}" height="{sq}" rx="1.2" fill="{color}"/>')
 
-    words = DISPLAY_NAME.upper().split()
-    longest_cols = max(len(w) for w in words) * 6 - 1
+    name = DISPLAY_NAME.upper()
+    longest_cols = len(name) * 6 - 1
     step = min(8.6, 490.0 / max(1, longest_cols))
     box = step * 0.82
     tx0, ty0 = 308.0, 34.0
-    line_h = 7 * step + 10
-    for li, word in enumerate(words):
-        for ci, ch in enumerate(word):
-            glyph = FONT_5X7.get(ch, FONT_5X7[" "])
-            for row_i, row in enumerate(glyph):
-                for col_i, bit in enumerate(row):
-                    if bit == "1":
-                        col_global = ci * 6 + col_i
-                        lx = tx0 + col_global * step
-                        ly = ty0 + li * line_h + row_i * step
-                        seed = (col_global * 37 + row_i * 17 + li * 53) % 11
-                        # Assign ~18% of text pixels random independent blinking even during calm hold
-                        pick = (col_global * 29 + row_i * 41 + li * 71) % 17
-                        if pick == 0:
-                            cls = "ht hb1"
-                            delay = ((col_global * 13 + row_i * 7) % 19) * 0.17
-                        elif pick == 5:
-                            cls = "ht hb2"
-                            delay = ((col_global * 19 + row_i * 11) % 23) * 0.15
-                        elif pick == 11:
-                            cls = "ht hb3"
-                            delay = ((col_global * 11 + row_i * 23) % 17) * 0.21
-                        else:
-                            cls = "ht"
-                            delay = col_global * 0.032 + seed * 0.025
-                        rects.append(
-                            f'<rect class="{cls}" style="animation-delay:{delay:.3f}s" '
-                            f'x="{lx:.1f}" y="{ly:.1f}" width="{box:.1f}" height="{box:.1f}" rx="1.6" fill="#E81919"/>'
-                        )
+    for ci, ch in enumerate(name):
+        glyph = FONT_5X7.get(ch, FONT_5X7[" "])
+        for row_i, row in enumerate(glyph):
+            for col_i, bit in enumerate(row):
+                if bit == "1":
+                    col_global = ci * 6 + col_i
+                    lx = tx0 + col_global * step
+                    ly = ty0 + row_i * step
+                    seed = (col_global * 37 + row_i * 17) % 11
+                    pick = (col_global * 29 + row_i * 41) % 17
+                    if pick == 0:
+                        cls = "ht hb1"
+                        delay = ((col_global * 13 + row_i * 7) % 19) * 0.17
+                    elif pick == 5:
+                        cls = "ht hb2"
+                        delay = ((col_global * 19 + row_i * 11) % 23) * 0.15
+                    elif pick == 11:
+                        cls = "ht hb3"
+                        delay = ((col_global * 11 + row_i * 23) % 17) * 0.21
+                    else:
+                        cls = "ht"
+                        delay = col_global * 0.032 + seed * 0.025
+                    rects.append(
+                        f'<rect class="{cls}" style="animation-delay:{delay:.3f}s" '
+                        f'x="{lx:.1f}" y="{ly:.1f}" width="{box:.1f}" height="{box:.1f}" rx="1.6" fill="{RED}"/>'
+                    )
 
     # Portrait pixels turn cleanly OFF and ON in place (opacity only, no scale/transform)
     # Grouped into 24 scattered pixel buckets for crisp 120fps GPU compositing & compact SVG size
@@ -428,10 +425,12 @@ def build_hero(data):
         ".hb3{transform-box:fill-box;transform-origin:center;animation:hBlinkC 6.1s steps(1,end) infinite;will-change:transform,opacity;}"
         "@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}"
         ".dot{animation:blink 1.6s cubic-bezier(.4,0,.2,1) infinite;will-change:opacity;}"
+        "@keyframes flowerFall{0%{transform:translate(0,-20px) rotate(0deg);opacity:0}8%{opacity:.85}100%{transform:translate(var(--drift),300px) rotate(300deg);opacity:0}}"
+        ".flower{transform-box:fill-box;transform-origin:center;animation:flowerFall var(--speed) linear infinite;will-change:transform,opacity}"
     )
 
     bio_lines = textwrap.wrap(data["bio"], width=44)[:2]
-    bio_y = ty0 + len(words) * line_h + 22
+    bio_y = ty0 + 7 * step + 22
     bio_svg = []
     for i, line in enumerate(bio_lines):
         bio_svg.append(
@@ -442,7 +441,33 @@ def build_hero(data):
         f'<rect class="dot" x="{tx0}" y="{loc_y - 10:.1f}" width="10" height="10" rx="2.2" fill="{RED}"/>'
         f'<text x="{tx0 + 18}" y="{loc_y:.1f}" fill="{MUTED}" font-size="13.5">{esc(data["location"])}</text>'
     )
-    return svg_shell(840, 280, "".join(portrait_groups) + "".join(name_rects) + "".join(bio_svg) + loc_svg, extra_css=hero_css)
+
+    flower_svg = []
+    for i, (x, delay, speed, drift) in enumerate([
+        (280, -1.2, 8.5, 18),
+        (330, -5.4, 10.2, -24),
+        (390, -3.1, 9.1, 32),
+        (455, -7.0, 11.4, -18),
+        (520, -2.3, 8.8, 26),
+        (585, -6.2, 10.8, -30),
+        (650, -4.0, 9.6, 20),
+        (715, -8.1, 12.0, -22),
+        (770, -1.8, 9.9, 28),
+        (815, -5.7, 11.0, -16),
+    ]):
+        y = -8 - (i % 3) * 12
+        petal = CORAL if i % 2 == 0 else "#FFC3DC"
+        flower_svg.append(
+            f'<g class="flower" style="animation-delay:{delay:.1f}s;--speed:{speed:.1f}s;--drift:{drift}px">'
+            f'<g transform="translate({x} {y})">'
+            f'<circle cx="0" cy="-3" r="3" fill="{petal}"/><circle cx="3" cy="0" r="3" fill="{petal}"/>'
+            f'<circle cx="0" cy="3" r="3" fill="{petal}"/><circle cx="-3" cy="0" r="3" fill="{petal}"/>'
+            f'<circle cx="0" cy="0" r="1.8" fill="#FFF1F7"/>'
+            f'</g></g>'
+        )
+
+    body = "".join(portrait_groups) + "".join(name_rects) + "".join(bio_svg) + loc_svg + "".join(flower_svg)
+    return svg_shell(840, 280, body, extra_css=hero_css)
 
 
 def build_about(data, longest, best_month):
