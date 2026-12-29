@@ -16,7 +16,7 @@ DISPLAY_NAME = "SRINISH A"
 FALLBACK_BIO = "Software developer learning to build practical applications with Java, Python, and modern web technologies."
 FALLBACK_LOCATION = "India"
 ROLE_LABEL = "Software developer"
-WEBSITE_URL = "https://github.com/Srinishaproject"
+WEBSITE_URL = "https://srinisha-portfolio.vercel.app"
 OUT_DIR = Path("assets")
 EXCLUDED_REPOS = {USERNAME.lower(), "skills-introduction-to-git"}
 
@@ -211,7 +211,7 @@ def fetch_github_data():
             "location": u["location"] or FALLBACK_LOCATION,
             "avatar_url": u["avatarUrl"],
             "created_year": u["createdAt"][:4],
-            "website": u["websiteUrl"] or WEBSITE_URL,
+            "website": WEBSITE_URL,
             "total_contributions": cal["totalContributions"],
             "commits": cc["totalCommitContributions"] + cc["restrictedContributionsCount"],
             "prs": cc["totalPullRequestContributions"],
@@ -259,7 +259,7 @@ def fetch_github_data():
         "location": user.get("location") or FALLBACK_LOCATION,
         "avatar_url": user.get("avatar_url") or f"https://github.com/{USERNAME}.png",
         "created_year": (user.get("created_at") or "2024")[:4],
-        "website": user.get("blog") or WEBSITE_URL,
+        "website": WEBSITE_URL,
         "total_contributions": 0,
         "commits": 0,
         "prs": 0,
@@ -860,7 +860,19 @@ def write_readme(data):
     if website and not website.startswith(("http://", "https://")):
         website = "https://" + website
 
-    md = f"""<p align="center">
+    md = f"""<h1 align="center">Hi, I'm Srinish A 👋</h1>
+
+<p align="center">
+  <b>Srinish A is a software developer building practical applications with Java, Python, and modern web technologies.</b>
+</p>
+
+<p align="center">
+  <a href="{WEBSITE_URL}"><b>View my portfolio</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/{USERNAME}"><b>Explore my GitHub</b></a>
+</p>
+
+<p align="center">
   <img src="./assets/sq-hero.svg" width="100%" alt="{esc(DISPLAY_NAME)}, drawn in red squares" />
 </p>
 

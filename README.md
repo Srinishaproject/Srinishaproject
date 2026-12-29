@@ -1,3 +1,15 @@
+<h1 align="center">Hi, I'm Srinish A 👋</h1>
+
+<p align="center">
+  <b>Srinish A is a software developer building practical applications with Java, Python, and modern web technologies.</b>
+</p>
+
+<p align="center">
+  <a href="https://srinisha-portfolio.vercel.app"><b>View my portfolio</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://github.com/Srinishaproject"><b>Explore my GitHub</b></a>
+</p>
+
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-hero-light.svg" /><img src="./assets/sq-hero.svg" width="100%" alt="SRINISH A, drawn in red squares" /></picture>
 </p>
@@ -33,7 +45,7 @@
 
 <p align="center">
   <a href="https://github.com/Srinishaproject"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-link-github-light.svg" /><img src="./assets/sq-link-github.svg" width="24%" alt="GitHub" /></picture></a>
-  <a href="https://github.com/Srinishaproject"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-link-website-light.svg" /><img src="./assets/sq-link-website.svg" width="24%" alt="Website" /></picture></a>
+  <a href="https://srinisha-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-link-website-light.svg" /><img src="./assets/sq-link-website.svg" width="24%" alt="Website" /></picture></a>
 </p>
 
 <p align="center">
