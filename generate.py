@@ -206,7 +206,7 @@ def fetch_github_data():
                 lname = edge["node"]["name"]
                 lang_bytes[lname] = lang_bytes.get(lname, 0) + edge["size"]
         return {
-            "name": u["name"] or DISPLAY_NAME,
+            "name": DISPLAY_NAME,
             "bio": u["bio"] or FALLBACK_BIO,
             "location": u["location"] or FALLBACK_LOCATION,
             "avatar_url": u["avatarUrl"],
@@ -254,7 +254,7 @@ def fetch_github_data():
             cur += timedelta(days=1)
         weeks.append({"contributionDays": days})
     return {
-        "name": user.get("name") or DISPLAY_NAME,
+        "name": DISPLAY_NAME,
         "bio": user.get("bio") or FALLBACK_BIO,
         "location": user.get("location") or FALLBACK_LOCATION,
         "avatar_url": user.get("avatar_url") or f"https://github.com/{USERNAME}.png",
