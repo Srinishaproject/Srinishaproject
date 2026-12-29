@@ -1,17 +1,5 @@
-<h1 align="center">Hi, I'm Srinisha 👋</h1>
-
 <p align="center">
-  <b>Srinisha is a software developer building practical applications with Java, Python, and modern web technologies.</b>
-</p>
-
-<p align="center">
-  <a href="https://srinisha-portfolio.vercel.app"><b>View my portfolio</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/Srinishaproject"><b>Explore my GitHub</b></a>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-hero-light.svg" /><img src="./assets/sq-hero.svg" width="100%" alt="SRINISH A, drawn in red squares" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/sq-hero-light.svg" /><img src="./assets/sq-hero.svg" width="100%" alt="SRINISHA, drawn in red squares" /></picture>
 </p>
 
 <p align="center">
