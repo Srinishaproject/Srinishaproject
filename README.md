@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Srinish A 👋</h1>
+<h1 align="center">Hi, I'm Srinisha 👋</h1>
 
 <p align="center">
   <b>Srinisha is a software developer building practical applications with Java, Python, and modern web technologies.</b>
