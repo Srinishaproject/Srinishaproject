@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image
 
 USERNAME = "Srinishaproject"
-DISPLAY_NAME = "SRINISH A"
+DISPLAY_NAME = "SRINISHA"
 FALLBACK_BIO = "Software developer learning to build practical applications with Java, Python, and modern web technologies."
 FALLBACK_LOCATION = "India"
 ROLE_LABEL = "Software developer"
